@@ -93,7 +93,7 @@ when a locator is slow, so there is enough work to overlap. On one CPU, 4 worker
 
 | Run | Commit | Result | Notes |
 | --- | --- | --- | --- |
-| #1 | initial push | see the Actions tab | typecheck + 3 shards x 2 workers |
+| #1 | 87bc949 | green | typecheck + 3 shards x 2 workers, all jobs passed |
 
 ### Things I would do differently
 
